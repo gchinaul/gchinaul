@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="GCHINAULT — Systems Engineering" width="100%" />
+<img src="assets/banner.svg" alt="GCHINAUL — Systems Engineering" width="100%" />
 
 <br/>
 
@@ -83,7 +83,7 @@ I use GitHub to document experiments, engineering projects and things I learn.
 
 <div align="center">
 
-**GCHINAULT**  
+**GCHINAUL**  
 `SYSTEMS THINKING` · `LOW-LEVEL ENGINEERING` · `CONTINUOUS LEARNING`
 
 <sub>Gabriel Chinault · 2026</sub>
