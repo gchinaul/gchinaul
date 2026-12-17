@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">GCHINAULT — Systems Engineering</title>
+  <desc id="desc">Obsidian black banner with silver typography and an abstract metallic orbital object.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171719"/><stop offset=".52" stop-color="#080809"/><stop offset="1" stop-color="#202023"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#85858a"/><stop offset=".48" stop-color="#f4f4f5"/><stop offset=".72" stop-color="#66666c"/><stop offset="1" stop-color="#e7e7e9"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".32" cy=".24" r=".78">
+      <stop offset="0" stop-color="#f5f5f6"/><stop offset=".18" stop-color="#8f8f95"/><stop offset=".48" stop-color="#29292e"/><stop offset=".78" stop-color="#09090b"/><stop offset="1" stop-color="#55555b"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55555a" stop-opacity="0"/><stop offset=".5" stop-color="#bdbdc2" stop-opacity=".7"/><stop offset="1" stop-color="#55555a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="8" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="8" fill="url(#grid)"/>
+  <path d="M0 292H1200" stroke="url(#line)" stroke-width="1"/>
+  <path d="M0 62H690" stroke="url(#line)" stroke-width="1" opacity=".55"/>
+  <g opacity=".18" fill="none" stroke="#d7d7dc">
+    <circle cx="920" cy="170" r="128"/><circle cx="920" cy="170" r="152" stroke-dasharray="2 8"/>
+    <ellipse cx="920" cy="170" rx="190" ry="62" transform="rotate(-28 920 170)"/>
+  </g>
+  <ellipse cx="920" cy="292" rx="115" ry="20" fill="#000" opacity=".8" filter="url(#shadow)"/>
+  <g transform="translate(920 166)">
+    <ellipse rx="104" ry="38" transform="rotate(-28)" fill="none" stroke="url(#metal)" stroke-width="2.2" opacity=".9"/>
+    <ellipse rx="76" ry="112" transform="rotate(34)" fill="none" stroke="#aaaab0" stroke-width="1" opacity=".55"/>
+    <circle r="69" fill="url(#orb)" stroke="#d8d8dc" stroke-opacity=".6" stroke-width="1.2"/>
+    <path d="M-50 -35Q-8 -78 38 -44" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-55 22Q-8 65 48 28" fill="none" stroke="#000" stroke-opacity=".8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="73" cy="-49" r="5" fill="#e7e7e9"/>
+  </g>
+  <g fill="#e9e9eb" font-family="Arial, Helvetica, sans-serif">
+    <text x="82" y="139" font-size="15" letter-spacing="5" fill="#9b9ba1">INDEPENDENT ENGINEERING PROFILE</text>
+    <text x="76" y="218" font-size="72" font-weight="700" letter-spacing="2">GCHINAULT</text>
+    <text x="82" y="257" font-size="15" letter-spacing="4" fill="#b5b5bb">SYSTEMS  /  KERNEL  /  SECURITY</text>
+    <text x="82" y="321" font-size="10" letter-spacing="3" fill="#77777e">GABRIEL CHINAULT</text>
+    <text x="1115" y="321" font-size="10" letter-spacing="2" text-anchor="end" fill="#77777e">EST. 2026</text>
+  </g>
+  <path d="M82 278H520" stroke="#bdbdc2" stroke-opacity=".45"/>
+  <circle cx="82" cy="278" r="2" fill="#eee"/>
+</svg>
