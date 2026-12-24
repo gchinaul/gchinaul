@@ -1,6 +1,4 @@
-<p><img src="assets/banner.jpg" alt="Gabriel Chinault, systems, security and web developer, 42 Nice" width="100%"></p>
-
-I co-wrote the **kernel of an operating system**, deployed applications on **Kubernetes**, and reproduced a **network attack** to learn how to stop it. I am on an internship in Monaco until 5 April 2027: web, AI, data, cybersecurity and low-level programming.
+<p><img src="assets/banner-tracks.jpg" alt="Gabriel Chinault. Unix and kernel, system administration, security. Web, data and AI. 42 Nice" width="100%"></p>
 
 **Available from 5 April 2027: six-month internship or one to two year work-study.**
 
@@ -10,11 +8,13 @@ I co-wrote the **kernel of an operating system**, deployed applications on **Kub
 <a href="mailto:gabriel.chinault@outlook.com"><img src="https://img.shields.io/badge/Email-0f3d38?style=for-the-badge" alt="Email"></a>
 </p>
 
-## A kernel, from scratch
+## My kernel, running
 
-<p><a href="https://github.com/gchinaul/Kernel"><img src="assets/kernel.png" alt="Our kernel running: its boot banner and the answer to the help command" width="100%"></a></p>
+<p><a href="https://github.com/gchinaul/Kernel"><img src="assets/kernel-live.png" alt="Animation of our kernel: it boots, then answers the commands help, stack and test-kfs-4" width="100%"></a></p>
 
 An x86 kernel in C and assembly, written with my teammate mmalie: boot, segmentation, paging, memory allocation, interrupts, keyboard and mouse. [Read the code](https://github.com/gchinaul/Kernel) or [try it in your browser](https://gchinaul.github.io/?lang=en#systeme).
+
+<p><img src="assets/stack.svg" alt="C, C++, assembly, Rust, Python, JavaScript, TypeScript, HTML, CSS, Docker, Kubernetes, Argo CD" width="100%"></p>
 
 ## More projects
 
@@ -53,17 +53,8 @@ A man-in-the-middle attack by ARP spoofing, built to understand how to defend ag
 
 ## Right now
 
+- Internship in Monaco until 5 April 2027: web, AI, data, cybersecurity and low-level programming
 - A C89 compiler written from scratch, lexical analysis so far: [CC1](https://github.com/gchinaul/CC1)
 - Quantum computing algorithms, run on an IBM machine: [Quantum_Computer](https://github.com/gchinaul/Quantum_Computer)
 
-## Toolbox
-
-| | |
-|:--|:--|
-| **Languages** | C, C++, x86 assembly, Rust, Python, JavaScript, TypeScript |
-| **Systems** | Linux, Unix, Shell, GDB, Valgrind, Git |
-| **Infrastructure** | Docker, Kubernetes, Argo CD, Vagrant |
-| **Web** | React, Next.js, Three.js, PostgreSQL, Django, Tailwind CSS |
-| **Spoken** | French (native), English (professional) |
-
-<sub>42 Nice, common core completed. School ambassador.</sub>
+<sub>Also: Linux, GDB, Valgrind, Git, React, Next.js, Three.js, PostgreSQL, Django. French (native), English (professional). 42 Nice common core completed, school ambassador.</sub>
