@@ -1,100 +1,61 @@
-<div align="center">
+<p align="center">
+  <a href="https://gchinaul.github.io/?lang=en">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gchinaul/gchinaul/main/assets/banner-mobile.svg">
+      <img src="assets/banner.svg" width="100%" alt="GCHINAULT, Gabriel Chinault, 42 Nice. An astronaut travels from planet to planet: Kernel, Systems, Security and Web are explored, Data and AI are ahead.">
+    </picture>
+  </a>
+</p>
 
-<img src="assets/banner.svg" alt="GCHINAUL — Systems Engineering" width="100%" />
+<p align="center">
+  I co-wrote the kernel of an operating system, deployed applications on Kubernetes, reproduced a network attack to learn how to stop it, and I am building seven applications during an internship in Monaco.
+</p>
 
-<br/>
+<p align="center"><b>In 2027 I am looking for a second work placement to complete my degree.</b></p>
 
-**GABRIEL CHINAULT**  
-`SYSTEMS ENGINEERING` · `KERNEL DEVELOPMENT` · `SECURITY`
+<p align="center">
+  <a href="https://gchinaul.github.io/?lang=en"><img src="assets/btn-portfolio.svg" width="96" alt="Portfolio"></a>
+  <a href="https://fr.linkedin.com/in/gabriel-chinault-0b687038b"><img src="assets/btn-linkedin.svg" width="96" alt="LinkedIn"></a>
+  <a href="mailto:gabriel.chinault@outlook.com"><img src="assets/btn-email.svg" width="96" alt="Email"></a>
+</p>
 
-*Understanding systems. Building with precision. Securing by design.*
+## 01 / EXPLORED
 
-<br/>
+<p align="center">
+  <a href="https://github.com/gchinaul/Kernel"><img src="assets/card-kernel.svg" width="404" alt="Kernel: An x86 kernel written with a teammate: over 5,000 lines of C and assembly."></a>
+  <a href="https://github.com/gchinaul/Inception_of_Things"><img src="assets/card-iot.svg" width="404" alt="Inception of Things: Kubernetes clusters, where Argo CD deploys every new version on its own."></a>
+  <a href="https://github.com/gchinaul/ft_malloc"><img src="assets/card-malloc.svg" width="404" alt="ft_malloc: Memory management rewritten by hand: my code decides where every byte goes."></a>
+  <a href="https://github.com/gchinaul/woody_woodpacker"><img src="assets/card-woody.svg" width="404" alt="woody_woodpacker: Encrypts another program and teaches it to decrypt itself when it starts. In pairs."></a>
+  <a href="https://github.com/gchinaul/ft_malcolm"><img src="assets/card-malcolm.svg" width="404" alt="ft_malcolm: ARP spoofing: fooling a machine about who another one is, to understand how to stop it."></a>
+  <a href="https://gchinaul.github.io/?lang=en"><img src="assets/card-portfolio.svg" width="404" alt="This portfolio: My kernel boots right in your browser, and you can type commands into it."></a>
+</p>
 
-<a href="https://gchinaul.github.io/?lang=en">
-  <img src="https://img.shields.io/badge/Portfolio-171717?style=flat-square" alt="Portfolio" />
-</a>
-<a href="https://fr.linkedin.com/in/gabriel-chinault-0b687038b">
-  <img src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square" alt="LinkedIn" />
-</a>
-<a href="mailto:gabriel.chinault@outlook.com">
-  <img src="https://img.shields.io/badge/Email-171717?style=flat-square" alt="Email" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=gchinaul&style=flat-square&color=777777&label=PROFILE+VIEWS" alt="Profile views" />
+## 02 / ON BOARD
 
-</div>
+<p align="center">
+  <a href="https://gchinaul.github.io/?lang=en">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gchinaul/gchinaul/main/assets/toolkit-mobile.svg">
+      <img src="assets/toolkit.svg" width="100%" alt="Tools: C, C++, RUST, ASSEMBLY, PYTHON, JAVASCRIPT, TYPESCRIPT, HTML, CSS, DOCKER, KUBERNETES, ARGO CD">
+    </picture>
+  </a>
+</p>
 
----
+## 03 / AHEAD
 
-## 01 / PROFILE
+<p align="center">
+  <a href="https://gchinaul.github.io/?lang=en">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gchinaul/gchinaul/main/assets/ahead-mobile.svg">
+      <img src="assets/ahead.svg" width="100%" alt="Ahead: KFS-X, our kernel, up to its last level; CC1, a c89 compiler, written from scratch; GOMOKU, an ai that plays, written in rust; QUANTUM, algorithms run on an ibm machine; DATA &amp; AI, the next great destination">
+    </picture>
+  </a>
+</p>
 
-I'm Gabriel Chinault, a computer science student focused on systems engineering and software development. I enjoy exploring how computers work beneath the surface — from low-level programming and Unix environments to infrastructure, security, data and AI.
+<p align="center">Already under way, in public: <a href="https://github.com/gchinaul/CC1">CC1</a> and <a href="https://github.com/gchinaul/Quantum_Computer">Quantum_Computer</a></p>
 
-My current level is **intermediate**, and I’m developing my skills through hands-on projects, experimentation and continuous learning.
+<p align="center">
+  <a href="https://gchinaul.github.io/?lang=en"><img src="assets/horizon.svg" width="100%" alt="The astronaut above the horizon of a planet"></a>
+</p>
 
-## 02 / TECHNICAL INTERESTS
-
-| AREA | FOCUS |
-|:--|:--|
-| **Systems & Kernel** | Unix internals, operating systems, low-level programming |
-| **Systems Administration** | Unix environments, shell scripting, automation |
-| **Security** | Systems security, hardening, infrastructure security |
-| **Infrastructure** | Docker, Kubernetes, containerized environments |
-| **Data & AI** | Data workflows, applied AI, intelligent systems |
-| **Web Engineering** | Frontend and backend application development |
-
-## 03 / TECHNOLOGY
-
-**LOW-LEVEL & SYSTEMS**
-
-![C](https://img.shields.io/badge/C-171717?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-171717?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![Rust](https://img.shields.io/badge/Rust-171717?style=flat-square&logo=rust&logoColor=CE422B)
-![Assembly](https://img.shields.io/badge/Assembly-171717?style=flat-square&logo=assemblyscript&logoColor=E5E5E5)
-![Unix](https://img.shields.io/badge/Unix-171717?style=flat-square&logo=linux&logoColor=E5E5E5)
-![Shell](https://img.shields.io/badge/Shell-171717?style=flat-square&logo=gnubash&logoColor=E5E5E5)
-
-**INFRASTRUCTURE**
-
-![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-171717?style=flat-square&logo=kubernetes&logoColor=326CE5)
-
-**WEB & BACKEND**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=1572B6)
-![React](https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-171717?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=3776AB)
-![Django](https://img.shields.io/badge/Django-171717?style=flat-square&logo=django&logoColor=44B78B)
-
-## 04 / SELECTED WORK
-
-| PROJECT | WHAT IT DOES |
-|:--|:--|
-| [**Kernel**](https://github.com/gchinaul/Kernel) | x86 kernel in C and assembly, written with a teammate |
-| [**Inception of Things**](https://github.com/gchinaul/Inception_of_Things) | K3s, Vagrant, Argo CD and GitLab |
-| [**woody_woodpacker**](https://github.com/gchinaul/woody_woodpacker) | ELF 64 packer, XTEA encryption in assembly |
-| [**ft_malloc**](https://github.com/gchinaul/ft_malloc) | A dynamic memory allocator |
-| [**ft_malcolm**](https://github.com/gchinaul/ft_malcolm) | ARP spoofing, to understand how to stop it |
-
-## 05 / GITHUB OVERVIEW
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gchinaul&show_icons=true&hide_border=true&bg_color=0B0B0C&title_color=E8E8E8&text_color=A7A7A7&icon_color=C7C7C7&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gchinaul&layout=compact&hide_border=true&bg_color=0B0B0C&title_color=E8E8E8&text_color=A7A7A7" alt="Most used languages" />
-
-</div>
-
----
-
-<div align="center">
-
-**GCHINAUL**  
-`SYSTEMS THINKING` · `LOW-LEVEL ENGINEERING` · `CONTINUOUS LEARNING`
-
-<sub>Gabriel Chinault · 2026</sub>
-
-</div>
+<p align="center"><i>Understanding systems. Building with precision. Securing by design.</i></p>
