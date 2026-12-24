@@ -2,7 +2,7 @@
   <a href="https://gchinaul.github.io/?lang=en">
     <picture>
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gchinaul/gchinaul/main/assets/banner-mobile.svg">
-      <img src="assets/banner.svg" width="100%" alt="GCHINAULT, Gabriel Chinault, 42 Nice. An astronaut travels from planet to planet: Kernel, Systems, Security and Web are explored, Data and AI are ahead.">
+      <img src="assets/banner.svg" width="100%" alt="GCHINAUL, Gabriel Chinault, 42 Nice. An astronaut travels from planet to planet: Kernel, Systems, Security and Web are explored, Data and AI are ahead.">
     </picture>
   </a>
 </p>
