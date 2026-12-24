@@ -1,6 +1,7 @@
 <p><img src="assets/banner-tracks.jpg" alt="Gabriel Chinault. Unix and kernel, system administration, security. Web, data and AI. 42 Nice" width="100%"></p>
 
-**Available from 5 April 2027: six-month internship or one to two year work-study.**
+**Available from 5 April 2027: six-month internship or one to two year work-study.**<br>
+From Cannes to Menton: Sophia Antipolis, Nice, Monaco.
 
 <p>
 <a href="https://gchinaul.github.io/?lang=en"><img src="https://img.shields.io/badge/Portfolio-ff7d5c?style=for-the-badge" alt="Portfolio"></a>
